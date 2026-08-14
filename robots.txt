@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://saastobazaar.com/sitemap.xml
